@@ -1,7 +1,5 @@
 # Conferidor de NF-e
 
-> **Situação:** em planejamento, ainda sem código.
-
 API que vai comparar os XML de um lote de notas fiscais com a planilha de lançamentos e explicar cada divergência.
 
 ## O problema
