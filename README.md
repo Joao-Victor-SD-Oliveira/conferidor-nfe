@@ -1,12 +1,12 @@
 # Conferidor de NF-e
 
-API que vai comparar os XML de um lote de notas fiscais com a planilha de lançamentos e explicar cada divergência.
+API para comparar os XML de um lote de notas fiscais com a planilha de lançamentos e explicar cada divergência.
 
 ## O problema
 
 Conferir nota por nota contra uma planilha é lento e deixa passar erro. O objetivo é apontar o que está diferente e por quê, e deixar a decisão com uma pessoa.
 
-## O que vai fazer
+## Funcionalidades
 
 - Ler um lote de XML de NF-e e uma planilha de lançamentos.
 - Apontar nota ausente, a mais, duplicada, com valor diferente ou arquivo inválido.
@@ -21,23 +21,14 @@ flowchart LR
     D --> E[Resultado com o motivo de cada divergência]
 ```
 
-## Tecnologias previstas
+## Tecnologias
 
 Python, FastAPI, Pydantic, pandas, PostgreSQL, pytest, Docker e GitHub Actions.
 
-## Como o resultado será medido
+## Critérios de teste
 
-- 35 cenários com o resultado esperado definido antes do código.
+- 35 cenários com o resultado esperado definido.
 - Tempo para conferir um lote de 1.000 notas.
-
-## Etapas
-
-- [ ] Definir os 35 cenários e o resultado esperado
-- [ ] Criar os arquivos fictícios
-- [ ] Regras de conferência com testes
-- [ ] API e banco de dados
-- [ ] Docker e instruções para rodar
-- [ ] Publicar as medidas
 
 ## Dados
 
@@ -45,4 +36,4 @@ Somente arquivos fictícios, criados para o projeto. Nenhum dado de cliente ou d
 
 ## Autoria
 
-Projeto de João Victor Oliveira. O README vai informar o que foi escrito por mim e o que teve apoio de IA.
+Projeto de João Victor Oliveira.
